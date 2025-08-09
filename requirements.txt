@@ -1,0 +1,4 @@
+# Requirements for the PyProjectDSL parser
+openai>=1.0.0
+lark>=1.1.0
+python-dotenv>=1.0.0
